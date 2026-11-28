@@ -1,5 +1,4 @@
 from fastapi import FastAPI, Depends, HTTPException, status
-import os
 from pydantic import BaseModel, Field
 from typing import List, Optional
 from database import lifespan, get_db
